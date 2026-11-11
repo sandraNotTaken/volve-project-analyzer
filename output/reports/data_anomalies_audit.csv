@@ -1,0 +1,5 @@
+date,well_name,column,original_value,corrected_value,reason
+2008-04-23,15/9-F-12,BORE_WAT_VOL,-14.19,0.0,Negative volume adjustment (reconciliation artifact clipped to 0)
+2009-03-03,15/9-F-14,BORE_WAT_VOL,-0.95,0.0,Negative volume adjustment (reconciliation artifact clipped to 0)
+2012-08-13,15/9-F-12,BORE_WAT_VOL,-457.84,0.0,Negative volume adjustment (reconciliation artifact clipped to 0)
+2012-08-13,15/9-F-14,BORE_WAT_VOL,-59.19,0.0,Negative volume adjustment (reconciliation artifact clipped to 0)

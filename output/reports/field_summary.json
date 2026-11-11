@@ -1,0 +1,33 @@
+{
+    "field_name": "Volve (Block 15/9, North Sea)",
+    "operator": "Equinor (formerly Statoil)",
+    "start_date": "2007-09-01",
+    "end_date": "2016-12-01",
+    "duration_days": 3380,
+    "total_records": 15634,
+    "unique_wells": 7,
+    "cumulative_oil": {
+        "sm3": 10033830.73,
+        "stb": 63110896.59,
+        "mmbbl": 63.111
+    },
+    "cumulative_gas": {
+        "sm3": 1474862437.81,
+        "scf": 52084275419.61,
+        "mmscf": 52084.28
+    },
+    "cumulative_produced_water": {
+        "sm3": 15318211.47,
+        "stb": 96348651.48,
+        "mmbbl": 96.349
+    },
+    "cumulative_water_injected": {
+        "sm3": 30330133.53,
+        "stb": 190770800.54,
+        "mmbbl": 190.771
+    },
+    "overall_water_cut_pct": 60.42,
+    "overall_gor_sm3_sm3": 146.99,
+    "overall_gor_scf_bbl": 825.28,
+    "voidage_replacement_ratio_surface": 1.196
+}
