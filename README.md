@@ -87,6 +87,9 @@ python main.py --no-plots
 
 # Force reload from raw Excel (bypassing CSV cache)
 python main.py --force-reload
+
+# Launch interactive Streamlit web dashboard
+streamlit run app.py
 ```
 
 ---
