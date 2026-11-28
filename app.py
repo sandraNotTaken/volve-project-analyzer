@@ -23,7 +23,6 @@ from src.plotly_viz import (
 
 st.set_page_config(
     page_title="Volve Field Production Dashboard",
-    page_icon="🛢️",
     layout="wide",
 )
 
@@ -43,7 +42,7 @@ field_summary = analytics.compute_field_summary()
 well_summary_df = analytics.compute_well_summary()
 
 # Header
-st.title("🛢️ Volve Field Production Analyzer Dashboard")
+st.title("Volve Field Production Analyzer Dashboard")
 st.markdown(
     "Interactive reservoir engineering and production analytics for Equinor's open-access **Volve Field** dataset (Block 15/9, Norwegian North Sea)."
 )
@@ -92,10 +91,10 @@ with tab3:
 st.markdown("---")
 
 # Performance Table and Data Hygiene
-with st.expander("📊 Wellbore Performance Summary Table"):
+with st.expander("Wellbore Performance Summary Table"):
     st.dataframe(well_summary_df, use_container_width=True)
 
-with st.expander(f"🔍 Data Hygiene & Anomaly Audit ({len(anomalies)} anomalies logged)"):
+with st.expander(f"Data Hygiene & Anomaly Audit ({len(anomalies)} anomalies logged)"):
     if anomalies:
         anom_df = pd.DataFrame([a.__dict__ for a in anomalies])
         st.dataframe(anom_df, use_container_width=True)
