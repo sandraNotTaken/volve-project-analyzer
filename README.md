@@ -116,12 +116,23 @@ volve-project-analyzer/
 │   ├── data_loader.py              # Excel reader with transparent caching
 │   ├── data_cleaner.py             # Anomaly auditor, shut-in detector & cleaner
 │   ├── analytics.py                # Petroleum engineering calculations & KPIs
-│   └── visualizer.py               # Publication-grade Matplotlib plots
+│   ├── visualizer.py               # Publication-grade Matplotlib plots
+│   ├── plotly_viz.py               # Interactive Plotly figures for web dashboard
+│   └── schema_mapper.py            # Auto-detection & mapping for custom datasets
+├── app.py                          # Streamlit web dashboard (Volve + custom datasets)
 ├── main.py                         # CLI entry point
 ├── requirements.txt                # Pinned dependencies
 ├── .gitignore                      # Git exclusion rules
 └── README.md                       # Documentation
 ```
+
+---
+
+## Universal Dataset Support
+The Streamlit dashboard (`app.py`) natively supports any arbitrary oilfield production dataset in addition to the default Volve data:
+* **Drag-and-Drop Ingestion**: Upload any daily or periodic `.csv` or `.xlsx` production telemetry file.
+* **Smart Column Auto-Detection**: Uses fuzzy alias matching to map disparate operator column names (`Date`, `Well Name`, `Oil`, `Gas`, `Water`, `Water Injection`, `Operating Hours`, `Well Type`).
+* **Manual Override**: Interactive sidebar column mapper allows immediate manual tuning if non-standard headers are supplied.
 
 ---
 
